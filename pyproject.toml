@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openclaw-power-user-audit"
+version = "0.1.0"
+description = "Audit OpenClaw workspace reliability and power-user readiness"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Tomas Mach" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ocpu-audit = "openclaw_power_user_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
