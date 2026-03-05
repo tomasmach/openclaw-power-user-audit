@@ -1,2 +1,0 @@
-[console_scripts]
-ocpu-audit = openclaw_power_user_audit.cli:main
